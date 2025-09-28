@@ -7,3 +7,5 @@ function printedSong() {
 
        console.log("Twinkle, twinkle, little star, \n");
        console.log("How I wonder what you are! \n");
+}
+printedSong();
