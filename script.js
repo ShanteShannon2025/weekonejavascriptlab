@@ -9,7 +9,7 @@ function refrain() {
 
 
 function refactoredSong() {
-       refrain();
+       console.log(refactoredRefrain);
 
        console.log("We hear he is a whiz of a Wiz, \n");
        console.log("if ever a Wiz there was. \n");
@@ -20,6 +20,6 @@ function refactoredSong() {
        console.log("Because, because, because, because, \n");
        console.log("Because, because, because of the wonderful things he does! \n");
 
-       refrain();
+       console.log(refactoredRefrain);
 }
 refactoredSong();
