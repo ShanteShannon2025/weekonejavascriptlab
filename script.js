@@ -1,6 +1,10 @@
+function refrain() {
+    console.log("We're off to see the Wizard\n");
+    console.log("The Wonderful Wizard of Oz! \n");
+   }
+
 function printedSong() {
-       console.log("We're off to see the Wizard\n");
-       console.log("The Wonderful Wizard of Oz! \n");
+       refrain();
 
        console.log("We hear he is a whiz of a Wiz, \n");
        console.log("if ever a Wiz there was. \n");
@@ -11,7 +15,5 @@ function printedSong() {
        console.log("Because, because, because, because, \n");
        console.log("Because, because, because of the wonderful things he does! \n");
 
-       console.log("We're off to see the Wizard, \n");
-       console.log("The Wonderful Wizard of Oz! \n");
-       }
+       refrain();}
 printedSong();
