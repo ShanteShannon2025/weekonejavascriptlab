@@ -1,2 +1,2 @@
 # weekonejavascriptlab
-Week one Javascript lab review for Codex
+Week one Javascript lab 1 Review
