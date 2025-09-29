@@ -2,6 +2,7 @@ function refactoredRefrain() {
        const refrain = "We're off to see The Wizard \nThe Wonderful Wizard of Oz";
 
        return refrain;
+}
 
    function refactoredSong() {
        console.log(refactoredRefrain());
@@ -14,4 +15,4 @@ function refactoredRefrain() {
        console.log(refactoredRefrain());
    }
 
-    refactoredSong();
+    refactoredSong ();  
